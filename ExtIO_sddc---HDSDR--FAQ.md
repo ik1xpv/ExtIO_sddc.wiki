@@ -10,4 +10,5 @@ Every sample rate uses a bandpass filter centered on the LO position. It filters
 A procedure to receive full LW MW band:
 * Set the sample rate to 4 MHz , the reason is that the band filter has not a sharp cutoff so 2 MHz gives a useful bandwidth that is narrow for a 0-2 MHz span.
 * Tune LO display to 1 MHz and lock it (The locking of LO is done moving the mouse on LO label left of display and clicking right button of mouse).
-* Move the zoom control of HDSDR to see spectrum from 0 to 2MHz. [https://sdr-prototypes.blogspot.com/2020/12/extiosddcdll-v11-rc1.html](https://sdr-prototypes.blogspot.com/2020/12/extiosddcdll-v11-rc1.html)
+* Move the zoom control of HDSDR to see spectrum from 0 to 2MHz. 
+[https://sdr-prototypes.blogspot.com/2020/12/extiosddcdll-v11-rc1.html](https://sdr-prototypes.blogspot.com/2020/12/extiosddcdll-v11-rc1.html)
