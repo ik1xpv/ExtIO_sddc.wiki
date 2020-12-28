@@ -1,5 +1,4 @@
-### 1) I want to use the bandwidth edges correctly in LW MW, I have to set lower the Local Oscillator (LO) even to see the frequencies. Why?
-
+### [#114](https://github.com/ik1xpv/ExtIO_sddc/issues/114) I want to use the bandwidth edges correctly in LW MW, I have to set lower the Local Oscillator (LO) even to see the frequencies. Why?
 If you select the 16 MHz bandwidth and you set the LO to 7MHz you get the full spectrum like this.
 ![16 MHz sample rate with 7MHz LO](https://user-images.githubusercontent.com/9883800/102720525-2465bc80-42f5-11eb-99cc-c65bd838b62d.png)
 While if you set the LO at 8MHz you get the following situation.
